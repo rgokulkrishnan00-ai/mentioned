@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mentioned FAQ</title>
-<meta name="description" content="Common questions about Mentioned, the free AI visibility check for local businesses.">
+<meta name="description" content="Common questions about Mentioned, the free AI visibility check for small SaaS products.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--r:#ff3b1f;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#ffffff);--mute:light-dark(rgba(17,17,17,.6),rgba(255,255,255,.62));--line:light-dark(rgba(17,17,17,.12),rgba(255,255,255,.14));--ease:cubic-bezier(.22,1,.36,1);--disp:"Inter Tight",system-ui,sans-serif}
+:root{color-scheme:light;--r:#ff3b1f;--bg:#ffffff;--ink:#0b0b0b;--mute:rgba(17,17,17,.66);--line:rgba(17,17,17,.13);--ease:cubic-bezier(.22,1,.36,1);--disp:"Inter Tight",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
@@ -16,7 +16,7 @@ a{color:inherit}
 nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px}
 .brand{font:800 22px/1 var(--disp);letter-spacing:-.04em;text-decoration:none}
 .brand i{color:var(--r);font-style:normal}
-.cta{font:600 14px/1 Inter,sans-serif;padding:12px 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;transition:background .3s var(--ease),color .3s var(--ease)}
+.cta{font:600 14px/1 Inter,sans-serif;padding:12px 18px;border:1px solid var(--line);border-radius:10px;text-decoration:none;transition:background .3s var(--ease),color .3s var(--ease)}
 .cta:hover{background:var(--ink);color:var(--bg)}
 main{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);padding-block:clamp(40px,7vw,104px);align-items:start}
 h1{font:800 clamp(38px,5vw,60px)/1.02 var(--disp);letter-spacing:-.045em;margin:0}
@@ -25,7 +25,7 @@ details{border-bottom:1px solid var(--line)}
 details:first-child{border-top:1px solid var(--line)}
 summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;list-style:none;font:600 20px/1.25 var(--disp);letter-spacing:-.02em}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--r);font-size:26px;line-height:1;transition:transform .3s var(--ease)}
+summary::after{content:"+";font-weight:500;font-size:26px;line-height:1;transition:transform .3s var(--ease)}
 details[open] summary::after{transform:rotate(45deg)}
 details p{margin:0;padding:0 40px 24px 0;color:var(--mute);max-width:62ch}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--r);outline-offset:3px}
@@ -37,18 +37,19 @@ footer{padding-block:28px;border-top:1px solid var(--line);color:var(--mute);fon
 <body>
 <nav class="wrap"><a class="brand" href="./">mentioned<i>.</i></a><a class="cta" href="./#join">Get the free check</a></nav>
 <main class="wrap">
- <h1>Good questions, straight <em>answers.</em></h1>
+ <h1>Good questions, straight answers.</h1>
  <div>
-  <details open><summary>What is Mentioned?</summary><p>A check that shows whether ChatGPT, Gemini and Perplexity name your business when customers ask for a recommendation. If they name someone else, you see who.</p></details>
-  <details><summary>Is it really free?</summary><p>Yes, for the first 100 businesses on the list. We don't ask for a card. If you later want us to make the fixes for you, we agree that separately. You can also take the report and do it yourself.</p></details>
-  <details><summary>What will I get?</summary><p>One short report by email. It shows how often you're named, who's named instead, the exact answers the AI gave, and what to fix first.</p></details>
-  <details><summary>How does the check work?</summary><p>We ask three AI assistants 15 questions your customers would ask in your city, then count how often your business comes up. AI answers change from day to day and person to person, so treat your score as a snapshot.</p></details>
-  <details><summary>When will I get my report?</summary><p>We work through the list in the order people join and email your report when it's ready.</p></details>
-  <details><summary>Can you guarantee AI will recommend me?</summary><p>No, and nobody honestly can. We show you the listing, review and website changes most likely to help. The AI companies decide what their assistants say.</p></details>
-  <details><summary>What do you do with my details?</summary><p>We use your business name, city, type and email to run your check and send it. No calls, no spam.</p></details>
+  <details open><summary>What is Mentioned?</summary><p>A check that shows whether ChatGPT, Gemini and Perplexity name your product when buyers ask for a recommendation. If they name another tool, you see who.</p></details>
+  <details><summary>Who runs it?</summary><p>I do. I am Gokul Krishnan, a computer science engineering student in Coimbatore, India, and I run this on my own under my small business, Luvia. Email me at gokul@luvias.in.</p></details>
+  <details><summary>Is it really free?</summary><p>Yes, for the first 100 products. No card. You can take the report and make the fixes yourself. If you want me to make them, it is $99 once, and you pay after you have the work.</p></details>
+  <details><summary>What will I get?</summary><p>One short report by email. It shows how often your product is named, what's named instead, the exact answers the AI gave, and what to fix first.</p></details>
+  <details><summary>How does the check work?</summary><p>I ask three AI assistants 15 questions your buyers would ask, and count how often your product comes up. Each question is asked once in each app, 45 answers in all, in new private chats. AI answers change from day to day and person to person, so treat your score as a snapshot.</p></details>
+  <details><summary>When will I get my report?</summary><p>I do these one at a time, in the order requests come in, and email yours when it is ready.</p></details>
+  <details><summary>Can you guarantee AI will recommend me?</summary><p>No, and nobody honestly can. I show you the website and comparison page changes I would make first. The AI companies decide what their assistants say.</p></details>
+  <details><summary>What do you do with my details?</summary><p>I use your product name, website, type and email to run your check and send it. Nothing else. To have them deleted, email gokul@luvias.in.</p></details>
  </div>
 </main>
-<footer class="wrap">A free AI visibility check for local businesses.</footer>
+<footer class="wrap">A free AI visibility check for small SaaS products.</footer>
 <script>
 /* keep ?src= so signups still show where they came from */
 document.querySelectorAll('a[href^="./"]').forEach(a=>{a.href='./'+location.search+new URL(a.href).hash});

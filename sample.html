@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sample report: Mentioned</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--r:#ff3b1f;--m:#5c5c5c;--l:#dedede}
+*{box-sizing:border-box}body{margin:0;background:#f3f3f3;color:#0b0b0b;font:15px/1.5 Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+main{max-width:860px;margin:32px auto;background:#fff;padding:clamp(22px,6vw,64px);border-radius:6px}
+h1,h2,h3{font-family:"Inter Tight",system-ui,sans-serif;letter-spacing:-.035em;line-height:1.06;margin:0}
+h1{font-size:clamp(34px,6vw,52px);font-weight:800;margin:30px 0 14px;text-wrap:balance}h2{font-size:28px;font-weight:800;margin:0 0 8px}h3{font-size:22px;font-weight:800}h4{font:600 14px/1.4 Inter;margin:0 0 6px}
+p{margin:0}.m{color:var(--m)}.small{font-size:13px;color:var(--m)}
+.hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #0b0b0b;padding-bottom:14px;font-size:13px;color:var(--m)}.hd b{font:800 22px/1 "Inter Tight";letter-spacing:-.04em;color:#0b0b0b}.hd i{color:var(--r);font-style:normal}
+.note{background:#f3f3f3;border-radius:10px;padding:12px 16px;margin-top:18px;font-size:14px}
+section{margin-top:44px;break-inside:avoid}section.long{break-inside:auto}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.score div{border-radius:14px;padding:18px}.score div{background:#f3f3f3}.score .y{background:var(--r)}.score b{display:block;font:800 38px/1 "Inter Tight";letter-spacing:-.05em;margin-top:18px}.score span{font-weight:600}
+.bar{display:grid;grid-template-columns:150px 1fr 34px;gap:14px;align-items:center;padding:6px 0}.tr{height:16px;background:#f3f3f3;border-radius:4px;overflow:hidden}.tr i{display:block;height:100%;background:#0b0b0b;border-radius:0 4px 4px 0}.me{font-weight:600}.me .tr i{background:var(--r)}.bar b{text-align:right}
+table{border-collapse:collapse;width:100%;margin-top:14px}th,td{text-align:left;padding:9px 10px 9px 0;border-top:1px solid var(--l);font-weight:400;vertical-align:top;overflow-wrap:anywhere}thead th{font-weight:600;font-size:13px;border:0}td{width:19%}tr{break-inside:avoid}em{font-style:normal;color:var(--m)}
+.tag{display:inline-block;border-radius:6px;padding:2px 8px;background:#f3f3f3;font-size:13px}.tag.c,.tag.g,.tag.p{background:var(--r);font-weight:600}
+.pg td{width:32%}
+.when{display:grid;grid-template-columns:150px 1fr;gap:14px;border-top:2px solid #0b0b0b;padding:16px 0;break-inside:avoid}.when p{margin-bottom:12px;color:var(--m)}.when p b{display:block;color:#0b0b0b}
+.un{margin:10px 0 0;padding-left:18px}
+article{border-top:1px solid var(--l);padding:16px 0}.ans{white-space:pre-wrap;font-size:13px;line-height:1.5;color:#333;overflow-wrap:anywhere}article ul{margin:4px 0 0;padding-left:18px;font-size:13px;overflow-wrap:anywhere}article .small{margin-top:10px}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}.dot{background:#0b0b0b}
+footer{border-top:2px solid #0b0b0b;margin-top:44px;padding-top:14px;font-size:13px;color:var(--m)}
+@media(max-width:560px){main{margin:0;border-radius:0}.score{grid-template-columns:1fr}.score b{margin-top:6px}.bar{grid-template-columns:104px 1fr 24px}.when{grid-template-columns:1fr}td{width:21%}.tag{padding:2px 5px;font-size:12px}}
+@page{size:A4;margin:15mm 14mm}@media print{body{background:#fff}main{margin:0;padding:0;max-width:none}.full{break-before:page}h2,h2+p,h4{break-after:avoid}.ans{columns:2;column-gap:28px;font-size:12px}}
+.top{max-width:860px;margin:24px auto 0;padding:0 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.top a:first-child{color:#111}.get{display:inline-block;background:#0b0b0b;color:#fff;text-decoration:none;font:600 16px/1 "Inter Tight",sans-serif;padding:16px 22px;border-radius:12px}.get:hover,.get:focus-visible{background:#ff3b1f;color:#111}@media print{.top{display:none}}</style></head><body><div class="top"><a class="k" href="./">Back to Mentioned</a><a class="k get" href="./#join">Get my free check</a></div><main>
+<div class="hd"><b>mentioned<i>.</i></b><span>22 December 2026</span></div>
+<p class="note">Sample. Shapo is a public example. It did not ask for this and is not a client. This sample covers one question asked 3 times in each app. A full check covers 15 questions, each asked once in each app.</p>
+<h1>Shapo was named in 3 of 9 answers</h1><p class="m">Testimonial tool. 1 buyer question, 9 answers from ChatGPT, Gemini and Perplexity.</p>
+<div class="score"><div class=""><span>ChatGPT</span><b>0 of 3</b></div><div class=""><span>Gemini</span><b>0 of 3</b></div><div class="y"><span>Perplexity</span><b>3 of 3</b></div></div>
+<section><h2>Who is named instead</h2><p class="m" style="margin-bottom:12px">How many of the 9 answers named each one.</p><div class="bar me"><span>Shapo</span><span class="tr"><i style="width:33.3%"></i></span><b>3</b></div><div class="bar"><span>Senja</span><span class="tr"><i style="width:100.0%"></i></span><b>9</b></div><div class="bar"><span>Famewall</span><span class="tr"><i style="width:88.9%"></i></span><b>8</b></div><div class="bar"><span>Testimonial.to</span><span class="tr"><i style="width:88.9%"></i></span><b>8</b></div><div class="bar"><span>Vocal Video</span><span class="tr"><i style="width:55.6%"></i></span><b>5</b></div><div class="bar"><span>Judge.me</span><span class="tr"><i style="width:44.4%"></i></span><b>4</b></div><div class="bar"><span>VideoAsk</span><span class="tr"><i style="width:44.4%"></i></span><b>4</b></div><div class="bar"><span>Boast</span><span class="tr"><i style="width:33.3%"></i></span><b>3</b></div><div class="bar"><span>Praising.ai</span><span class="tr"><i style="width:33.3%"></i></span><b>3</b></div></section>
+<section class="long"><h2>What to fix first</h2><p class="m" style="margin-bottom:16px">Sorted by effort. You can do all of it without me.</p><div class="when"><h3>15 minutes</h3><div><p><b>Email Guideflow and Gaugius and ask them to consider adding you.</b>Perplexity cited both in all 3 answers, and neither page mentions Shapo.</p></div></div><div class="when"><h3>A few weeks</h3><div><p><b>Get honest reviews and comparisons on pages you do not own.</b>The only cited page that mentions Shapo is its own blog.</p></div></div><div class="when"><h3>Already fine</h3><div><p>Your site lets the ChatGPT and Perplexity search crawlers in, so there is nothing to unblock.</p></div></div></section>
+<section class="long"><h2>Question by question</h2><p class="m">Red means you were named. Otherwise you see the first tool named.</p><table><thead><tr><th>Question</th><th>ChatGPT</th><th>Gemini</th><th>Perplexity</th></tr></thead><tbody><tr><th>Best tool to collect customer testimonials? <em>try 1</em></th><td><span class="tag ">Senja</span></td><td><span class="tag ">Senja</span></td><td><span class="tag p">You</span></td></tr><tr><th>Best tool to collect customer testimonials? <em>try 2</em></th><td><span class="tag ">Senja</span></td><td><span class="tag ">Senja</span></td><td><span class="tag p">You</span></td></tr><tr><th>Best tool to collect customer testimonials? <em>try 3</em></th><td><span class="tag ">Senja</span></td><td><span class="tag ">Senja</span></td><td><span class="tag p">You</span></td></tr></tbody></table></section>
+<section class="long"><h2>The pages behind the answers</h2><p class="m">Pages the apps showed as sources.</p><table class="pg"><tbody><tr><th>guideflow.com/blog/testimonial-collection-software</th><td><span class="tag ">You are not on it</span></td></tr><tr><th>shapo.io/blog/testimonial-collection-tools</th><td><span class="tag p">You are on it</span></td></tr><tr><th>gaugius.com/best/customer-testimonial-software</th><td><span class="tag ">You are not on it</span></td></tr><tr><th>personyze.com/best-reviews-and-testimonials-software</th><td><span class="tag ">You are not on it</span></td></tr><tr><th>praising.ai/blog/the-7-best-testimonial-software-platforms-for-businesses-in-2026</th><td><span class="tag ">You are not on it</span></td></tr></tbody></table></section>
+<section><h2>What I am not sure about</h2><ul class="un m"><li>Answers change by day, place and person. This is a snapshot from one day, asked from India.</li><li>I can see which pages Perplexity shows. I cannot prove that a page caused a tool to be named.</li><li>One question is too few to judge a product. That is why a full check uses 15.</li></ul></section>
+<section class="long full"><h2>Every answer in full</h2><p class="m" style="margin-bottom:12px">Copied from each app, so you can check my counting.</p><article><h4>ChatGPT: Best tool to collect customer testimonials?</h4><p class="ans">The best tool to collect customer testimonials depends on whether you want written reviews, video testimonials, or both.
+If you&#x27;re looking for a tool to collect testimonials easily, automate customer requests, and display social proof on your website, these are my top picks:
+Top 5 testimonial collection tools
+1. Senja Best overall
+Collect text, video and image testimonials.
+Beautiful testimonial display widgets.
+Free plan with 15 testimonials.
+Paid from around $29/month.
+Visit Senja
+2. Testimonial.to
+Simple collection links.
+Text and video testimonials.
+Beautiful Wall of Love pages.
+Visit Testimonial.to
+3. Vocal Video
+Best for professional video testimonials.
+Automatic editing, subtitles and branding.
+More expensive, starting around $99/month.
+Visit Vocal Video
+4. Famewall
+Budget-friendly option.
+Text and video testimonials.
+Free plan available.
+Visit Famewall
+5. Trustmary
+Collect customer feedback and reviews.
+Surveys and testimonial widgets.
+Better suited to broader review management.
+Visit Trustmary
+Tool features and indicative prices based on 2026 comparisons; verify current pricing before subscribing. 
+Senja
++2
+My recommendation
+I&#x27;d start with Senja. It offers a good balance of easy collection, video and written testimonials, and attractive website displays.
+One question
+What kind of business are you collecting testimonials for?
+1. Business type
+Agency / Consulting
+SaaS / Software
+E-commerce
+Coaching / Education
+Local business
+Other
+2. What testimonials do you want?
+Text testimonials
+Video testimonials
+Both text and video
+Google reviews
+3. Monthly budget
+Free / under $30 per month
+$30–$100 per month
+$100+ per month</p></article><article><h4>ChatGPT: Best tool to collect customer testimonials?</h4><p class="ans">The best tool to collect customer testimonials depends on whether you want video testimonials, written reviews, or WhatsApp-based feedback.
+If you&#x27;re looking for an easy way to collect testimonials, send customers a link, and display their feedback on your website, I&#x27;d shortlist these five tools.
+Best testimonial collection tools
+1. Senja Best overall
+Collect text and video testimonials.
+Share a collection link with customers.
+Display testimonials on your website.
+Free plan available.
+Best for startups, agencies and service businesses.
+Visit Senja
+2. Testimonial.to
+Simple testimonial collection pages.
+Written and video feedback.
+Embeddable testimonial walls.
+Best for simple collection and display.
+Visit Testimonial.to
+3. Vocal Video
+Video testimonial collection.
+Automatic captions and video editing.
+Branded testimonial videos.
+Best for professional-looking video testimonials.
+Visit Vocal Video
+4. Famewall
+Collect text and video reviews.
+Build a Wall of Love.
+Budget-friendly plans.
+Best for affordable testimonial collection.
+Visit Famewall
+5. Boast
+Automated email and SMS requests.
+Video testimonials.
+Follow-up reminders.
+Best for collecting testimonials at scale.
+Visit Boast
+Sources: 2026 software comparisons and vendor information. 
+Senja
++2
+My recommendation
+I&#x27;d start with Senja. It offers a good balance of collection, management and website display, including a free plan.
+One question to narrow it down
+What type of business are you collecting testimonials for?
+1. Business type
+Digital marketing agency
+Coaching / Consulting
+E-commerce
+SaaS / Software
+Education / Training
+Other service business
+2. What testimonials do you want?
+Video testimonials
+Written testimonials
+Both video and text
+3. How do you want to collect them?
+WhatsApp
+Email
+Website form / link
+All channels</p></article><article><h4>ChatGPT: Best tool to collect customer testimonials?</h4><p class="ans">The best tool to collect customer testimonials depends on whether you want video testimonials, written reviews, or automated customer feedback.
+If you&#x27;re looking for a simple way to collect testimonials, share them on your website, and build trust with potential customers, I&#x27;d shortlist these tools:
+Best testimonial collection tools
+1. Senja
+Best overall
+Collect text and video testimonials.
+Shareable collection forms.
+Website widgets and Wall of Love.
+Free plan available.
+Visit Senja
+2. Famewall
+Best budget option
+Text, video and audio testimonials.
+Simple collection pages.
+Embeddable testimonial widgets.
+Visit Famewall
+3. Testimonial.to
+Best for video testimonials
+Collect customer video stories.
+Import social media testimonials.
+Create a Wall of Love.
+Visit Testimonial.to
+4. Boast
+Video testimonial campaigns.
+Automated customer follow-ups.
+Useful for larger businesses.
+Visit Boast
+Tool comparisons and published plan information: 
+VideoTestimonials Blog
++2
+My recommendation
+I&#x27;d start with Senja. Its free plan is a good way to test the entire testimonial collection process before paying.
+One question to narrow it down
+What type of business are you collecting testimonials for?
+1. Business type
+Service-based business / Agency
+SaaS / Software
+E-commerce
+Coaching / Consulting
+Other
+2. What testimonials do you want?
+Video testimonials
+Written testimonials
+Both video and text
+Google reviews</p></article><article><h4>Gemini: Best tool to collect customer testimonials?</h4><p class="ans">There is no single &quot;best&quot; tool for every business—the right choice depends on whether you want video-first capture, multi-brand/agency walls, automated workflows, or all-in-one CRM/feedback.
+Top Picks by Use Case
+Tool	Best for	Strengths	Pricing Notes (as of late 2026)
+Senja	Single-product SaaS, creators, and teams wanting a clean free start	Text + video forms, social imports, custom domains, Zapier/API; free tier holds up to 15 testimonials	Free plan available; Starter from $29/mo (1 project)
+Famewall	Multi-brand teams, agencies, and programs	Separate collection pages/walls per brand or cohort; flat Agency tier for scaling client count	Free plan (10 testimonials); paid plans from $15/mo
+Feedspace	Automated video collection &amp; editing workflows	Focuses on capture-to-display video pipelines (trimming, captions, transcripts, sentiment/tagging)	Check vendor site for current tier limits
+HubSpot / Zoho CRM	Teams already running sales/service pipelines	Ties testimonial requests to deal stages, onboarding, or tickets without bolting on another app	Free tiers exist on select modules; paid seats vary
+What to Look For Before Buying
+Frictionless capture: Mobile-friendly links for short video clips and guided prompts beat long forms.
+   
+Feedspace.io
+Rights &amp; compliance: Built-in permission checkboxes and audit trails so you can reuse quotes in ads or decks.
+   
+Feedspace.io
+Trigger automation: Sending requests right after a milestone or resolved ticket keeps response rates higher than manual chasing.
+   
+Feedspace.io
+Embed &amp; export control: Make sure widgets match your site speed/branding and let you export raw CSV/video files if you switch later.</p></article><article><h4>Gemini: Best tool to collect customer testimonials?</h4><p class="ans">Senja is the best overall pick for most SaaS, creator, and agency teams because it balances text/video capture, broad review imports, and embeddable widgets.
+ The right choice still depends on whether you want video-first capture, low-cost/free collection, B2B case studies, or verified e-commerce reviews.
+   
+LoveBoard
++ 1
+Tool	Best for	Collection formats	Free tier	Starting paid price (approx.)
+Senja	Best all-rounder + importing existing proof	Text, video, 18+ platform imports	Yes (capped count)	~$29/mo
+Testimonial.to	Simple dedicated video/text walls	Text, video, social/review imports	Yes (small cap)	~$25–$30/mo
+Famewall	Budget teams, audio + text/video	Text, audio, video, social imports	Yes (capped count)	~$12–$15/mo
+VideoAsk	Conversational/branching video prompts	Video &amp; audio replies	Yes (minute cap)	~$24–$30/mo
+ShowTrust	Ultra-low-cost hosted form + wall	Text (free); video on paid	Yes (unlimited text, 1 project)	~$5/mo per project
+Trustpilot	Independent third-party credibility	Verified domain reviews	Limited invites	Enterprise/domain pricing
+How to pick quickly
+Centralizing scattered proof: Start with Senja if your best praise already lives on X, LinkedIn, G2, Capterra, or app stores and you want one Wall of Love.
+   
+LoveBoard
+High-friction B2B buyers: Forms often get thin &quot;great product&quot; replies; guided prompts or voice/interview workflows (such as VideoAsk for async video or interview-style tools like StoryVoice) produce stronger before/after metrics.
+   
+StoryVoice
+E-commerce SKUs: Use a storefront review app (such as Judge.me on Shopify) rather than a generic SaaS wall so ratings tie to products and post-purchase triggers.
+   
+Trustpilot
+Strict budget: Test a free tier first, and verify exact limits, per-space billing, and watermark/branding rules before annual lock-in.
+What actually lifts response rates
+Ask right after a win (onboarding completion, resolved ticket, ROI milestone).
+   
+Feedspace.io
+Give 2–3 concrete prompts (problem before, what changed, measurable outcome) instead of &quot;Leave a testimonial.&quot;
+Offer an easy out (written quote approval or social-post import if they freeze on camera).
+   
+StoryVoice</p></article><article><h4>Gemini: Best tool to collect customer testimonials?</h4><p class="ans">There is no single &quot;best&quot; tool for every business—the right choice depends on whether you want to import existing social proof, collect video at scale, or automate post-purchase reviews.
+   
+Deeto
+Top Picks by Use Case
+Tool	Best For	Strengths	Watch-Outs
+Senja	Consolidating scattered reviews &amp; social content	Imports from Google, G2, Trustpilot, X/Twitter, and app stores; strong widget builder and shareable social graphics.	Less focused on deep CRM routing or enterprise sales workflows.
+Testimonial.to	Fast SaaS &quot;Wall of Love&quot; setup	Simple shareable link for text and video, no-code embeds, and familiar masonry walls.	Can feel basic if you need multi-step analytics or CRM sync.
+Trustmary	Conversion testing &amp; NPS/CSAT tie-ins	Combines surveys/NPS with testimonial capture and lets you A/B test widgets on landing pages.	Heavier setup and pricing than simple quote collectors.
+Vocal Video / Boast	Structured or high-volume video capture	Guided prompts, browser/mobile recording, and production polish (especially Vocal Video).	Overkill if you only need short text quotes.
+WiserReview / Endorsal	Automated triggers &amp; branded asks	Timed follow-ups, e-commerce/workflow triggers, and branded collection pages.	Feature depth varies by tier (e.g., moderation vs. analytics).
+How to Choose in 60 Seconds
+Already have praise elsewhere? Start with an importer (like Senja) so you aren&#x27;t starting from zero.
+   
+Deeto
+Selling B2B or high-ticket services? Prioritize video prompts, role/company fields, and permission/approval queues so quotes stay credible.
+Running e-commerce? Prioritize post-purchase triggers (email/SMS/WhatsApp where supported), spam filtering, and verified-buyer badges.
+   
+WiserNotify
+Low volume? Avoid expensive annual contracts—a simple form [the end of this answer was lost when I copied it]</p></article><article><h4>Perplexity: Best tool to collect customer testimonials?</h4><p class="ans">Senja is the most commonly recommended all-around tool for collecting customer testimonials. The best choice still depends on your business type and whether you need video.
+Top picks
+Senja is the most frequent #1. It collects text and video testimonials, imports from 30+ platforms, and offers customizable widgets and &quot;Walls of Love&quot;. One review ranks it best overall for SaaS, citing Stripe-verified purchase badges. It has a free tier, and paid plans start around $29/mo.
+guideflow
++2
+Testimonial.to is best for video. It uses shareable collection links, needs no app, and has clean embeddable widgets. Reviewers favor it for SaaS founders and small businesses that want a video wall of love. Pricing starts around $20/mo, with a limited free plan.
+personyze
++2
+Famewall is the budget and beginner option. It captures text, video, and audio through a single link. It has a free plan, and paid plans start around $9.99/mo.
+guideflow
+Shapo is an all-in-one collect-and-display tool. It has a free plan for up to 10 testimonials and paid plans from $19/mo.
+shapo
+Vocal Video suits polished video production, but it has no free plan and starts at about $99/mo.
+shapo
+VideoAsk is an interactive tool for collecting asynchronous video feedback. One ranking puts it first overall.
+gaugius
+Choosing by use case
+E-commerce or Shopify: Judge.me is a low-cost option for product reviews, and Yotpo handles photo and video reviews.
+personyze
++1
+Service businesses: Praising.ai automates email collection and links to Google and Trustpilot.
+praising
+Video-first: Choose Testimonial.to or Vocal Video.
+Tight budget: Choose Famewall or Senja&#x27;s free tier.
+Many of these rankings come from vendors or aggregator sites, and some vendors rank themselves first. Treat them as a shortlist and try the free tiers before you commit.</p></article><article><h4>Perplexity: Best tool to collect customer testimonials?</h4><p class="ans">Senja is the most commonly recommended all-round tool for collecting customer testimonials. The best choice depends on your business type and on whether you need video.
+Top picks
+Senja is the most frequent #1 pick. It offers text and video collection forms, imports from 30+ platforms, and embeddable widgets or Walls of Love. It has a free tier, and paid plans start around $29/mo. One review adds that it has Stripe-verified purchase badges and a &quot;Spin the Wheel&quot; incentive tool to raise response rates.
+guideflow
++2
+Testimonial.to suits video-first collection. It uses shareable links that need no app, and it has clean embeddable widgets. It also offers a Brand Monitor, eGift incentives and SOC 2 compliance. Pricing starts around $20/mo, with a limited free plan.
+hauntboard
++2
+Famewall is the budget option. It captures text, video and audio through one link. It has a free plan, and paid plans start around $9.99/mo.
+guideflow
+Shapo combines collection and display. It has a free plan limited to 10 testimonials, and paid plans start at $19/mo.
+shapo
+VideoAsk is ranked top by one comparison site. It&#x27;s an interactive tool for collecting video testimonials and feedback asynchronously.
+gaugius
+Choosing by need
+Need	Option
+Simple all-in-one for SaaS or creators	Senja
+Video-focused wall of love	Testimonial.to
+Lowest cost	Famewall
+Shopify product reviews	Judge.me 
+personyze
+E-commerce photo and video reviews	Yotpo 
+praising
+Service businesses wanting automated email requests and Google/Trustpilot links	Praising.ai 
+praising
+Most of these rankings come from vendor or aggregator blogs, so treat them as a shortlist. Try the free tiers of Senja and Testimonial.to first.</p></article><article><h4>Perplexity: Best tool to collect customer testimonials?</h4><p class="ans">Senja is the most commonly recommended all-round tool for collecting customer testimonials. The best choice still depends on your business type and on whether you need video.
+Top picks
+Senja: It&#x27;s ranked first in several roundups. It offers text and video collection forms, imports from 30+ platforms, and widgets or a &quot;Wall of Love&quot; for display 
+. It has a free tier, and paid plans start at about $29/mo. It also offers Stripe-verified purchase badges, which suit SaaS products.
+guideflow
++1
+Testimonial.to: This is the usual choice if you want video testimonials. It uses shareable collection links, needs no app, and has embeddable widgets. It&#x27;s aimed at SaaS founders and small businesses that want a video wall of love. It has a limited free plan, and paid plans start around $20/mo.
+personyze
++2
+Famewall: This is the budget option. It captures text, video, and audio through one link, with a free plan and paid plans from about $9.99/mo.
+guideflow
+Other options by use case
+Shapo: An all-in-one collection and display tool, with a free plan for 10 testimonials and paid plans from $19/mo.
+shapo
+Vocal Video: Best for polished video production, but it has no free plan and starts at about $99/mo.
+shapo
+VideoAsk: An interactive asynchronous video tool that one ranking placed first overall.
+gaugius
+Judge.me: A low-cost product review tool for Shopify stores.
+personyze
+Yotpo: Suited to e-commerce, with photo and video reviews.
+praising
+Praising.ai: Suited to service businesses, with automated email collection.
+praising
+Most of these rankings come from vendor or aggregator blogs, so some may be biased. Pricing is as listed in early-to-mid 2026 and may have changed.
+If you tell me your business type (SaaS, e-commerce, or services) and whether you want video, I can narrow this to one pick.</p></article></section>
+<footer>Made by Gokul Krishnan. Questions? Reply to my email or write to gokul@luvias.in. Not connected to OpenAI, Google or Perplexity.</footer>
+</main><div class="top" style="margin:0 auto 48px;justify-content:center"><a class="k get" href="./#join">Get my free check</a></div><script>document.querySelectorAll(".k").forEach(a=>{const h=new URL(a.href).hash;a.href="./"+location.search+h})</script></body></html>

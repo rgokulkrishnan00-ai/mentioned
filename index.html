@@ -3,163 +3,226 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mentioned waitlist</title>
-<meta name="claude:search" content="A landing page and waitlist for Mentioned, a free check that shows a local business whether AI assistants like ChatGPT, Gemini and Perplexity name it when customers ask for a recommendation. Visitors watch an animated AI answer, read how the check works and join the waitlist with their business name, city, type and email. Minimal black, white and red orange design over a looping video background. Also called an AI search visibility check or GEO audit.">
+<title>Mentioned: does AI recommend your SaaS?</title>
+<meta name="description" content="A free check of whether ChatGPT, Gemini and Perplexity name your product. For small SaaS founders. Run by Gokul Krishnan, an engineering student in Coimbatore, India.">
+<meta property="og:type" content="website"><meta property="og:title" content="Does ChatGPT recommend your SaaS?"><meta property="og:description" content="A free check for small SaaS founders. See the exact answers and what to fix first."><meta property="og:url" content="https://rgokulkrishnan00-ai.github.io/mentioned/"><meta property="og:image" content="https://rgokulkrishnan00-ai.github.io/mentioned/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%201000%22%20width%3D%221000%22%20height%3D%221000%22%3E%3Crect%20width%3D%221000%22%20height%3D%221000%22%20fill%3D%22%23ff3b1f%22/%3E%3Cg%20transform%3D%22translate%28-27%2020%29%22%3E%3Cpath%20d%3D%22M262%20652V452A97%2097%200%200%201%20456%20452V652M456%20452A97%2097%200%200%201%20650%20452V652%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2292%22%20stroke-linecap%3D%22butt%22/%3E%3Ccircle%20cx%3D%22782%22%20cy%3D%22596%22%20r%3D%2256%22%20fill%3D%22%23111%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--k:#111111;--w:#ffffff;--r:#ff3b1f;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#ffffff);--mute:light-dark(rgba(17,17,17,.6),rgba(255,255,255,.62));--line:light-dark(rgba(17,17,17,.12),rgba(255,255,255,.14));--ease:cubic-bezier(.22,1,.36,1);--disp:"Inter Tight",system-ui,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Black and white. Red only ever means you. */
+:root{color-scheme:light;--r:#ff3b1f;--k:#0b0b0b;--w:#fff;--ink:#0b0b0b;--mute:#5a5a5a;--line:#dedede;--soft:#f3f3f3;--ease:cubic-bezier(.22,1,.36,1);--disp:"Inter Tight",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-::selection{background:var(--r);color:var(--w)}
-.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
+html{scroll-behavior:smooth}html,body{margin:0}
+body{background:var(--w);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}::selection{background:var(--r);color:var(--k)}
+.wrap{max-width:1320px;margin:0 auto;width:100%}.pad{padding-left:max(4.5vw,18px);padding-right:max(4.5vw,18px)}
+.band{padding-block:clamp(72px,10vw,150px)}.soft{background:var(--soft)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+h2{font:800 clamp(36px,5.4vw,72px)/1 var(--disp);letter-spacing:-.045em;margin:0 0 18px;text-wrap:balance}
+h3{font:800 24px/1.12 var(--disp);letter-spacing:-.03em;margin:0}
+.sub{color:var(--mute);margin:0;max-width:46ch}.src{font-size:14px;color:var(--mute);margin:26px 0 0;max-width:80ch}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 48px;flex-wrap:wrap}.top h2{margin:0}.top p{margin:0;max-width:38ch;color:var(--mute);font-size:17px}h2.sm{font-size:clamp(28px,3vw,40px)}
+.brand{font:800 22px/1 var(--disp);letter-spacing:-.04em}.brand i{color:var(--r);font-style:normal}
 
 /* hero */
 .hero{position:relative;min-height:100svh;color:var(--w);background:var(--k);display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
 .hero video,.hero .shade{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.hero video{object-fit:cover}
-.hero .shade{background:linear-gradient(90deg,rgba(17,17,17,.82) 0%,rgba(17,17,17,.45) 55%,rgba(17,17,17,.2) 100%)}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px}
-.brand{font:800 22px/1 var(--disp);letter-spacing:-.04em}
-.brand i{color:var(--r);font-style:normal}
-nav a.cta{font:600 14px/1 Inter,sans-serif;padding:12px 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;text-decoration:none;transition:background .3s var(--ease),border-color .3s var(--ease)}
-nav a.cta:hover{background:var(--w);color:var(--k);border-color:var(--w)}
-.hgrid{flex:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(24px,5vw,64px)}
-h1{font:800 clamp(38px,5.4vw,68px)/1.02 var(--disp);letter-spacing:-.045em;margin:0 0 22px}
-h1 .wd{display:inline-block;opacity:0;transform:translateY(.45em);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-h1 .wd.on{opacity:1;transform:none}
+.hero{background:var(--k) url(wall.jpg) center/cover}.hero video{object-fit:cover;opacity:0}.hero video.on{opacity:1}
+#pz{font:inherit;color:inherit;background:none;border:0;padding:8px 6px;margin-left:4px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}#pz:hover{color:var(--w)}#pz:focus-visible{outline:2px solid var(--w)}
+@media(max-width:699px){.hero{background-image:url(wall-phone.jpg)}}
+.hero .shade{background:linear-gradient(90deg,rgba(11,11,11,.95) 0%,rgba(11,11,11,.86) 34%,rgba(11,11,11,.4) 52%,rgba(11,11,11,0) 68%),linear-gradient(0deg,rgba(11,11,11,.7),rgba(11,11,11,0) 22%)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:24px}
+nav .links{display:flex;gap:28px;margin-left:auto;margin-right:14px;font-size:15px}nav .links a{text-decoration:none;color:rgba(255,255,255,.72)}nav .links a:hover{color:var(--w)}
+nav a.cta{font:600 14px/1 Inter,sans-serif;white-space:nowrap;padding:13px 18px;border:1px solid rgba(255,255,255,.4);border-radius:10px;text-decoration:none;transition:background .3s var(--ease),color .3s var(--ease)}nav a.cta:hover{background:var(--w);color:var(--k)}
+.stage{flex:1;display:flex;flex-direction:column;justify-content:center;padding-block:clamp(28px,5vw,64px)}
+h1{font:800 clamp(46px,7.3vw,112px)/.94 var(--disp);letter-spacing:-.055em;margin:0 0 28px;max-width:9.4ch}
 h1 em{font-style:normal;color:var(--r)}
-.lead{font-size:18px;color:rgba(255,255,255,.72);max-width:52ch;margin:0}
+h1 .wd{display:inline-block;opacity:0;transform:translateY(.4em);transition:opacity .9s var(--ease),transform .9s var(--ease)}h1 .wd.on{opacity:1;transform:none}
+.lead{font-size:clamp(17px,1.4vw,20px);color:rgba(255,255,255,.8);max-width:44ch;margin:0}
+.quick{display:flex;gap:8px;margin-top:34px;max-width:500px;padding:7px;border-radius:14px;background:var(--w)}
+.quick input{flex:1;border:0;background:none;min-height:52px;padding:0 14px;font-size:17px;color:var(--ink);box-shadow:none!important}.quick:focus-within{outline:3px solid var(--r);outline-offset:3px}
+.quick button{min-height:52px;padding:0 22px;border-radius:9px;white-space:nowrap}
+.cap{padding-bottom:26px;margin-top:0;margin-bottom:0;font-size:13px;color:rgba(255,255,255,.62)}
 
-/* AI answer card */
-.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:22px;padding:22px;min-height:360px;display:flex;flex-direction:column;gap:14px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tab{font:600 12px/1 Inter,sans-serif;padding:7px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.6);transition:all .4s var(--ease)}
-.tab.on{background:var(--w);color:var(--k);border-color:var(--w)}
-.q{align-self:flex-end;background:var(--w);color:var(--k);padding:12px 16px;border-radius:18px 18px 4px 18px;font-weight:600;max-width:90%;min-height:48px}
-.q .cur{display:inline-block;width:2px;height:1em;background:var(--r);vertical-align:-2px;margin-left:2px;animation:bl 1s steps(1) infinite}
-@keyframes bl{50%{opacity:0}}
-.ans{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ans li{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:12px;background:rgba(255,255,255,.07);opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
-.ans li.on{opacity:1;transform:none}
-.ans b{font:600 13px/1 var(--disp);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);flex:none}
-.you{margin-top:auto;display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
-.you span{color:rgba(255,255,255,.66);font-size:14px}
-.you strong{font:800 34px/1 var(--disp);letter-spacing:-.03em;color:var(--r)}
-.ex{font-size:13px;color:rgba(255,255,255,.5);margin:0}
-
-/* form */
-.join{background:var(--bg);color:var(--ink)}
-.jgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);padding-block:clamp(48px,7vw,104px);align-items:start}
-h2{font:800 clamp(30px,3.8vw,48px)/1.04 var(--disp);letter-spacing:-.04em;margin:0 0 16px}
-.sub{color:var(--mute);margin:0;max-width:46ch}
-.count{display:flex;align-items:baseline;gap:10px;margin-top:28px}
-.count strong{font:800 64px/1 var(--disp);letter-spacing:-.05em;color:var(--r)}
-.count span{color:var(--mute);max-width:16ch;line-height:1.3}
-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+/* form and buttons */
+form{color:var(--ink)}#form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;background:var(--w);border-radius:18px;padding:clamp(20px,3vw,36px)}
 label{display:grid;gap:6px;font-size:14px;font-weight:600}
-input,select{font:inherit;font-size:16px;padding:14px 16px;min-height:52px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);transition:border-color .25s var(--ease)}
-input:focus,select:focus{outline:none;border-color:var(--r);box-shadow:0 0 0 3px rgba(255,59,31,.18)}
+input,select{font:inherit;font-size:16px;padding:14px 16px;min-height:54px;border:1px solid #c9c9c9;border-radius:10px;background:var(--w);color:var(--ink);transition:border-color .25s var(--ease)}
+input:focus,select:focus{outline:none;border-color:var(--k);box-shadow:0 0 0 3px rgba(11,11,11,.14)}
 .full{grid-column:1/-1}
-button{position:relative;overflow:hidden;font:600 17px/1 var(--disp);min-height:56px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);cursor:pointer;transition:transform .3s var(--ease)}
-button::before{content:"";position:absolute;inset:0;background:var(--r);transform:translateX(-101%);transition:transform .5s var(--ease)}
-button:hover::before,button:focus-visible::before{transform:none}
-button:hover,button:focus-visible{color:var(--w)}
-button span{position:relative}
-button:focus-visible{outline:3px solid var(--r);outline-offset:2px}
-.hp{position:absolute;left:-9999px}
-#msg{font-weight:600;min-height:1.5em;margin:0}
-.note{font-size:14px;color:var(--mute);margin:0}
+button,.btn{font:600 17px/1 var(--disp);min-height:58px;border:0;border-radius:10px;background:var(--k);color:var(--w);cursor:pointer;transition:background .3s var(--ease),color .3s var(--ease)}
+button:hover,.btn:hover{background:#333}button:focus-visible,.btn:focus-visible,.chip:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.quick button:hover{background:var(--r);color:var(--k)}
+.btn{display:inline-grid;place-items:center;padding:0 26px;text-decoration:none}
+.hp{position:absolute;left:-9999px}#msg{font-weight:600;min-height:1.5em;margin:0}.note{font-size:14px;color:var(--mute);margin:0}
+.join{background:var(--r);color:var(--k)}.join .sub{color:var(--k);font-size:18px;font-weight:500}.join h2{font-size:clamp(42px,6.4vw,92px);line-height:.95}
+.jgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding-block:clamp(64px,9vw,130px);align-items:center}
 
-/* steps */
-.how{border-top:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);padding-block:clamp(48px,6vw,88px)}
-.step .n{font:800 15px/1 var(--disp);color:var(--r);margin-bottom:14px;display:flex;align-items:center;gap:10px}
-.step .n::after{content:"";flex:1;height:1px;background:var(--line)}
-.step h3{font:800 24px/1.1 var(--disp);letter-spacing:-.03em;margin:0 0 8px}
-.step p{margin:0;color:var(--mute)}
+/* three lists, one red line */
+.slope{--h:clamp(50px,5.2vw,72px);--g:clamp(16px,7vw,110px);display:grid;grid-template-columns:auto var(--g) auto var(--g) auto;justify-content:space-between;margin-top:clamp(40px,6vw,84px)}
+.slope{grid-template-columns:minmax(0,1fr) var(--g) minmax(0,1fr) var(--g) minmax(0,1fr)}
+.col h3{height:52px;font-size:clamp(16px,1.9vw,26px)}
+.col ol{list-style:none;margin:0;padding:0}.col li{height:var(--h);display:flex;align-items:center;gap:clamp(6px,1vw,14px);font:600 clamp(13px,2.1vw,30px)/1.05 var(--disp);letter-spacing:-.03em}
+.col li b{font:500 clamp(11px,1vw,14px)/1 Inter,sans-serif;letter-spacing:0;color:#767676;width:1.1ch}
+.col li.me{color:var(--k)}.col li.me span{background:var(--r);border-radius:.22em;padding:.24em .4em;margin-left:-.1em}
+.col li:first-child{border-top:1px solid var(--k)}.col li.out{border-top:1px solid var(--line)}.col li.out.me span{background:none;box-shadow:inset 0 0 0 1.5px var(--r);color:var(--mute)}.col li.out b{display:none}
+.col .sc{margin:0;padding-top:16px;border-top:1px solid var(--k);font-size:14px;color:var(--mute)}.col .sc strong{display:block;font:800 clamp(28px,4.4vw,62px)/1 var(--disp);letter-spacing:-.05em;color:var(--ink)}.col .sc.me strong{color:#e12c12}
+.ln{margin-top:52px;height:calc(var(--h)*6);width:100%;overflow:visible}.ln path{fill:none;stroke:var(--k);stroke-width:1.5}.ln .me{stroke:var(--r);stroke-width:4}.ln .no{stroke-width:2;stroke-dasharray:3 5}
+.col li.go::after{content:"";flex:1;height:1.5px;background:var(--k);margin-left:clamp(2px,.6vw,10px)}.col li.me.go::after{height:4px;background:var(--r)}.col li.no.go::after{height:2px;background:repeating-linear-gradient(90deg,var(--r) 0 3px,transparent 3px 8px)}
+.anim .ln{clip-path:inset(-12px 100% -12px 0)}.anim li.go::after{transform:scaleX(0);transform-origin:0 50%}
+.anim.seen li.go::after{transform:none;transition:transform .6s var(--ease)}.anim.seen .ln{clip-path:inset(-12px 0 -12px 0);transition:clip-path .8s cubic-bezier(.6,0,.3,1) .35s}.anim.seen .ln~.col li.go::after{transition-delay:1s}.anim.seen .ln~.ln{transition-delay:1.3s;transition-duration:1.1s}
+.why{margin-top:clamp(56px,7vw,96px)}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:32px}.cols h3{margin-bottom:10px}
+.views{display:grid}.v{grid-area:1/1;margin:0;font-size:17px;color:#3d3d3d;visibility:hidden;opacity:0;transform:translateY(6px);transition:opacity .35s var(--ease),transform .35s var(--ease)}.v.on{visibility:visible;opacity:1;transform:none}
+.chips,.sw{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:46px;font:600 15px/1 Inter,sans-serif;padding:0 18px;border-radius:10px;border:1px solid #b9b9b9;background:none;color:var(--ink)}.chip:hover{background:none;border-color:var(--k)}.chip.on{background:var(--k);color:var(--w);border-color:var(--k)}
 
-/* stat band */
-.stat{background:var(--r);color:var(--w)}
-.sgrid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(40px,6vw,80px)}
-.big{font:800 clamp(88px,14vw,176px)/.85 var(--disp);letter-spacing:-.06em}
-.stat h2{margin:0 0 10px}
-.stat p{margin:0;opacity:.85;font-size:14px}
-footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:28px;color:var(--mute);font-size:14px}
-footer .brand{color:var(--ink)}
+/* 19 tools */
+.dark{background:var(--k);color:var(--w)}.dark p{color:rgba(255,255,255,.7);margin:0;max-width:40ch}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}.stick{position:sticky;top:64px}
+.dark .huge{font:800 clamp(130px,24vw,340px)/.76 var(--disp);letter-spacing:-.07em;color:var(--w);margin:0 0 34px -.04em}.dark h2{font-size:clamp(30px,3.6vw,48px)}
+table.t{border-collapse:collapse;width:100%;font-size:16px}.t th,.t td{vertical-align:middle;padding:0;height:37px;text-align:left;font-weight:500;border-top:1px solid rgba(255,255,255,.1)}.t thead th{font-size:13px;font-weight:600;border:0;color:rgba(255,255,255,.7)}
+.t tbody th{color:rgba(255,255,255,.7)}.t .all th{color:var(--w);font-weight:700}.t td{width:22%}
+.pp{display:flex;gap:4px}.pp i{width:18px;height:18px;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}.pp .on{background:var(--w)}
+.t .me th{color:var(--w);font-weight:700}.t .me .on{background:var(--r);box-shadow:none}.t tbody tr:hover th{color:var(--w)}
 
-@media(max-width:860px){.hgrid,.jgrid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.card{min-height:0}}
-@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}.sgrid{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}h1 .wd,.ans li{opacity:1;transform:none}}
+/* questions */
+.qbig{font:800 clamp(42px,8.6vw,136px)/.96 var(--disp);letter-spacing:-.055em;margin:clamp(32px,5vw,64px) 0 clamp(32px,4vw,52px);min-height:2.88em;text-wrap:balance}
+.cur{display:inline-block;width:.06em;height:.78em;background:var(--r);margin-left:.06em;vertical-align:-.04em;animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+
+/* how it works */
+.how3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}.how3>div{background:var(--w);border-radius:18px;padding:26px 26px 30px;display:flex;flex-direction:column}
+.pic{height:210px;display:grid;align-content:center;margin-bottom:22px}.how3 h3{margin-bottom:6px}.how3 p{margin:0;color:var(--mute)}
+.fake{display:flex;align-items:center;gap:10px;border:2px solid var(--k);border-radius:12px;padding:7px 7px 7px 16px;font:600 17px/1 var(--disp)}.fake b{margin-left:auto;background:var(--k);color:var(--w);border-radius:7px;padding:14px 16px;font-size:15px}.fake u{text-decoration:none;border-right:2px solid var(--r);padding-right:3px;white-space:nowrap}
+.r{display:grid;gap:7px;font-size:13px;font-weight:600;margin-bottom:16px}.r:last-child{margin:0}
+.cells{display:grid;grid-template-columns:repeat(15,1fr);gap:4px}.cells i{aspect-ratio:1;border-radius:3px;background:#ebebeb;position:relative;overflow:hidden}.cells i::after{content:"";position:absolute;inset:0;border-radius:3px;background:var(--k);transform:scale(0);transition:transform .45s var(--ease) calc(var(--d)*38ms)}.cells .y::after{background:var(--r)}.seen .cells i::after{transform:none}
+.mini{display:grid;gap:14px}.mini div{display:flex;align-items:center;gap:12px;font:600 18px/1.2 var(--disp);letter-spacing:-.015em}.mini s{flex:none;width:28px;height:28px;border-radius:7px;display:grid;place-items:center;background:var(--k);color:var(--w);text-decoration:none;font:600 14px/1 var(--disp)}
+
+/* report */
+.desk{background:var(--k);border-radius:18px;padding:clamp(22px,4.5vw,64px) clamp(18px,4.5vw,64px) 0;overflow:hidden}
+.paper{background:var(--w);padding:clamp(22px,3vw,40px);border-radius:4px 4px 0 0}
+.paper .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--k);padding-bottom:14px;margin-bottom:20px}.paper .hd span:last-child{font-size:13px;color:var(--mute)}
+.paper h3{font-size:clamp(28px,2.9vw,40px);line-height:1;letter-spacing:-.045em;margin-bottom:14px;text-wrap:balance}.paper h4{font:600 14px/1.4 Inter,sans-serif;margin:18px 0 2px}.paper p{margin:0;color:var(--mute);font-size:15px}
+.row{display:grid;grid-template-columns:92px minmax(0,1fr) 52px;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px}.row span:last-child{text-align:right}
+.pips{display:flex;gap:5px}.pips i{flex:1;height:14px;border-radius:3px;background:#e4e4e4}.pips i.on{background:var(--r)}
+.gets{list-style:none;margin:28px 0 32px;padding:0;font:600 21px/1.3 var(--disp);letter-spacing:-.02em}.gets li{padding:13px 0;border-top:1px solid var(--line)}.gets li:last-child{border-bottom:1px solid var(--line)}
+.time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(64px,8vw,120px)}.time div{border-top:2px solid var(--k);padding-top:18px}.time strong{display:block;font:800 clamp(32px,4.2vw,58px)/1 var(--disp);letter-spacing:-.05em;margin-bottom:12px}.time p{margin:0;color:var(--mute);max-width:34ch}
+
+/* price, faq */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}.plan{background:var(--w);border-radius:18px;padding:clamp(24px,3.4vw,44px)}.plan .pr{font:800 clamp(72px,10vw,150px)/.9 var(--disp);letter-spacing:-.065em;margin:22px 0 14px;color:inherit}.plan p{margin:0;color:var(--mute)}.plan ul{margin:26px 0 0;padding:0;list-style:none}.plan li{padding:13px 0;border-top:1px solid var(--line)}
+.plan.b{background:var(--k);color:var(--w)}.plan.b p:not(.pr){color:rgba(255,255,255,.7)}.plan.b li{border-color:rgba(255,255,255,.2)}
+.qa details{border-top:1px solid #cfcfcf}.qa details:last-of-type{border-bottom:1px solid #cfcfcf}.qa summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:600 20px/1.3 var(--disp);letter-spacing:-.015em}.qa summary::-webkit-details-marker{display:none}.qa summary::after{content:"+";font-weight:500}.qa details[open] summary::after{content:"\00d7"}.qa details p{margin:0 0 22px;color:var(--mute);max-width:58ch}
+footer{background:var(--k);color:rgba(255,255,255,.68);font-size:14px}footer>div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:40px}footer .brand{color:var(--w)}
+
+@media(max-width:860px){nav .links{display:none}.how3,.plans,.two,.time,.jgrid,.cols{grid-template-columns:minmax(0,1fr)}.stick{position:static}.pic{height:auto;min-height:130px}.time{gap:30px}
+ .hero .shade{background:linear-gradient(180deg,rgba(11,11,11,.92) 0%,rgba(11,11,11,.86) 52%,rgba(11,11,11,0) 66%,rgba(11,11,11,0) 76%,rgba(11,11,11,.96) 87%,#0b0b0b 100%)}
+ .stage{justify-content:flex-start;padding-block:26px 270px}.top{align-items:flex-start}.qbig{min-height:3.84em}}
+@media(max-width:560px){#form{grid-template-columns:minmax(0,1fr)}.quick{padding:6px}.quick button{padding:0 16px;font-size:16px}.quick input{padding:0 10px;font-size:16px}.pp i{width:15px;height:15px}.pp{gap:3px}.col li{letter-spacing:-.02em}.col li b{display:none}.slope{--g:18px}.col li.me span{padding:.2em .3em}.t{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after{transition:none!important;animation:none!important}h1 .wd{opacity:1;transform:none}.anim .ln{clip-path:none}.anim li.go::after{transform:none}}
 </style>
 </head>
 <body>
-
 <header class="hero">
- <video id="bg" autoplay muted loop playsinline poster="poster.jpg" aria-hidden="true"><source src="bg.mp4" type="video/mp4"></video>
+ <video id="bg" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
  <div class="shade"></div>
- <div class="wrap pad" style="width:100%">
-  <nav><span class="brand">mentioned<i>.</i></span><a class="cta" href="#join">Get the free check</a></nav>
+ <nav class="wrap pad"><span class="brand">mentioned<i>.</i></span><span class="links"><a href="#answers">Answers</a><a href="#how">How it works</a><a href="#sample">Sample</a><a href="#price">Price</a><a href="#faq">FAQ</a></span><a class="cta" href="#join">Get the free check</a></nav>
+ <div class="wrap pad stage">
+  <h1 id="h1">Does ChatGPT recommend your <em>SaaS?</em></h1>
+  <p class="lead">I ask ChatGPT, Gemini and Perplexity what your buyers would ask, then send you the exact answers and what to fix first.</p>
+  <form class="quick" id="quick" novalidate><label class="vh" for="qsite">Your website</label><input id="qsite" inputmode="url" autocomplete="url" placeholder="yourproduct.com"><button type="submit"><span>Check it free</span></button></form>
  </div>
- <div class="wrap pad hgrid" style="width:100%">
-  <div>
-   <h1 id="h1">Your customers ask AI now. Are you in the <em>answer?</em></h1>
-   <p class="lead">We ask ChatGPT, Gemini and Perplexity what your customers ask, show you where you're missing, and tell you exactly what to fix.</p>
-  </div>
-  <div class="card" aria-label="Example of an AI answer">
-   <div class="tabs" id="tabs"><span class="tab on">ChatGPT</span><span class="tab">Gemini</span><span class="tab">Perplexity</span></div>
-   <div class="q" id="q"><span id="qt"></span><span class="cur"></span></div>
-   <ol class="ans" id="ans"></ol>
-   <div class="you"><span id="youl">Your clinic was named in</span><strong id="score">0 of 15</strong></div>
-   <p class="ex">Example only. Businesses shown are made up.</p>
-  </div>
- </div>
+ <p class="wrap pad cap">Behind this: real answers from 22 December 2026. The red gaps are mine. <button type="button" id="pz">Pause film</button></p>
 </header>
 
-<section class="join" id="join">
- <div class="wrap pad jgrid">
-  <div>
-   <h2>Get your free AI visibility check</h2>
-   <p class="sub">15 real customer questions, 3 AI assistants, one short report by email with what to fix first.</p>
-   <div class="count"><strong id="seats">100</strong><span>free checks for the first businesses on the list</span></div>
+<section class="band" id="answers"><div class="wrap pad">
+ <div class="top"><h2>Same question.<br>Three different answers.</h2><p>Best tool to collect customer testimonials? Follow the red line: Shapo is missing in two apps and fourth in one.</p></div>
+ <div class="slope" id="slope"><div class="col"><h3>ChatGPT</h3><ol><li class="go"><b>1</b><span>Senja</span></li><li class="go"><b>2</b><span>Testimonial.to</span></li><li class=""><b>3</b><span>Vocal Video</span></li><li class="go"><b>4</b><span>Famewall</span></li><li class=""><b>5</b><span>Trustmary</span></li><li class="out me go no"><b></b><span>Shapo</span></li></ol><p class="sc"><strong>0 of 3</strong></p></div><svg class="ln" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="" vector-effect="non-scaling-stroke" d="M0 8.33C50 8.33 50 8.33 100 8.33"/><path class="" vector-effect="non-scaling-stroke" d="M0 25.00C50 25.00 50 25.00 100 25.00"/><path class="" vector-effect="non-scaling-stroke" d="M0 58.33C50 58.33 50 41.67 100 41.67"/><path class="me no" vector-effect="non-scaling-stroke" d="M0 91.67C50 91.67 50 91.67 100 91.67"/></svg><div class="col"><h3>Gemini</h3><ol><li class="go"><b>1</b><span>Senja</span></li><li class="go"><b>2</b><span>Testimonial.to</span></li><li class="go"><b>3</b><span>Famewall</span></li><li class=""><b>4</b><span>VideoAsk</span></li><li class=""><b>5</b><span>ShowTrust</span></li><li class="out me go"><b></b><span>Shapo</span></li></ol><p class="sc"><strong>0 of 3</strong></p></div><svg class="ln" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="" vector-effect="non-scaling-stroke" d="M0 8.33C50 8.33 50 8.33 100 8.33"/><path class="" vector-effect="non-scaling-stroke" d="M0 25.00C50 25.00 50 25.00 100 25.00"/><path class="" vector-effect="non-scaling-stroke" d="M0 41.67C50 41.67 50 41.67 100 41.67"/><path class="me" vector-effect="non-scaling-stroke" d="M0 91.67C50 91.67 50 58.33 100 58.33"/></svg><div class="col"><h3>Perplexity</h3><ol><li class=""><b>1</b><span>Senja</span></li><li class=""><b>2</b><span>Testimonial.to</span></li><li class=""><b>3</b><span>Famewall</span></li><li class="me "><b>4</b><span>Shapo</span></li><li class=""><b>5</b><span>Vocal Video</span></li><li class="out"></li></ol><p class="sc me"><strong>3 of 3</strong></p></div></div>
+ <p class="src">First five tools from one answer each. The score is from three tries in each app.</p>
+ <div class="why">
+  <div class="sw" id="sw"><button type="button" class="chip on" aria-pressed="true">How each one picks</button><button type="button" class="chip" aria-pressed="false">How to get in</button></div>
+  <div class="cols">
+   <div><h3>ChatGPT</h3><div class="views"><p class="v on">Can search the web. OpenAI says it sometimes sends your question to search partners, rewritten as shorter searches.</p><p class="v">Let its search crawler, OAI&#8209;SearchBot, reach your site. If it is blocked, you will not be shown in ChatGPT search answers.</p></div></div>
+   <div><h3>Gemini</h3><div class="views"><p class="v on">Writes an answer and sometimes adds sources. Google says not every answer has them, so I note which ones do.</p><p class="v">Publish useful pages that are not copies. For its own search, Google says you can ignore special AI files and tricks.</p></div></div>
+   <div><h3>Perplexity</h3><div class="views"><p class="v on">Searches the web when you ask, reads the pages it finds and shows them. In my test it kept citing the same few.</p><p class="v">Allow PerplexityBot. Then get onto the comparison pages it already cites, and write an honest one of your own.</p></div></div>
   </div>
-  <form id="form" novalidate>
-   <label>Business name<input id="business" name="business" autocomplete="organization" required></label>
-   <label>City<input id="city" name="city" autocomplete="address-level2" required></label>
-   <label class="full">Type of business
+  <p class="src">Background from <a href="https://help.openai.com/en/articles/9237897-chatgpt-search" rel="noopener">OpenAI</a>, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google</a> and <a href="https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work" rel="noopener">Perplexity</a>. None of them publishes exactly how it picks a name.</p>
+ </div>
+</div></section>
+
+<section class="band dark"><div class="wrap pad two">
+ <div class="stick"><p class="huge">4</p><h2 style="max-width:14ch">of 19 tools were named by all three apps</h2><p>11 were named by only one. Being known in one app does not mean you are known in the others.</p><p style="font-size:14px;margin-top:18px">Each square is one answer. Small test: one question, 9 answers, one day, asked from India.</p></div>
+ <table class="t"><thead><tr><th scope="col">Tool</th><th scope="col">ChatGPT</th><th scope="col">Gemini</th><th scope="col">Perplexity</th></tr></thead><tbody><tr class="all"><th scope="row">Senja</th><td title="Senja: named in 3 of 3 ChatGPT answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td><td title="Senja: named in 3 of 3 Gemini answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td><td title="Senja: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class="all"><th scope="row">Famewall</th><td title="Famewall: named in 3 of 3 ChatGPT answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td><td title="Famewall: named in 2 of 3 Gemini answers"><span class="pp" aria-label="2 of 3"><i class=on></i><i class=on></i><i></i></span></td><td title="Famewall: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class="all"><th scope="row">Testimonial.to</th><td title="Testimonial.to: named in 3 of 3 ChatGPT answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td><td title="Testimonial.to: named in 2 of 3 Gemini answers"><span class="pp" aria-label="2 of 3"><i class=on></i><i class=on></i><i></i></span></td><td title="Testimonial.to: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class="all"><th scope="row">Vocal Video</th><td title="Vocal Video: named in 2 of 3 ChatGPT answers"><span class="pp" aria-label="2 of 3"><i class=on></i><i class=on></i><i></i></span></td><td title="Vocal Video: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Vocal Video: named in 2 of 3 Perplexity answers"><span class="pp" aria-label="2 of 3"><i class=on></i><i class=on></i><i></i></span></td></tr><tr class=""><th scope="row">Judge.me</th><td title="Judge.me: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Judge.me: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Judge.me: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class=""><th scope="row">VideoAsk</th><td title="VideoAsk: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="VideoAsk: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="VideoAsk: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class=""><th scope="row">Boast</th><td title="Boast: named in 2 of 3 ChatGPT answers"><span class="pp" aria-label="2 of 3"><i class=on></i><i class=on></i><i></i></span></td><td title="Boast: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Boast: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">Trustmary</th><td title="Trustmary: named in 1 of 3 ChatGPT answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Trustmary: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Trustmary: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">Praising.ai</th><td title="Praising.ai: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Praising.ai: named in 0 of 3 Gemini answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Praising.ai: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class=" me"><th scope="row">Shapo</th><td title="Shapo: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Shapo: named in 0 of 3 Gemini answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Shapo: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class=""><th scope="row">Yotpo</th><td title="Yotpo: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Yotpo: named in 0 of 3 Gemini answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Yotpo: named in 3 of 3 Perplexity answers"><span class="pp" aria-label="3 of 3"><i class=on></i><i class=on></i><i class=on></i></span></td></tr><tr class=""><th scope="row">Endorsal</th><td title="Endorsal: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Endorsal: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Endorsal: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">Feedspace</th><td title="Feedspace: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Feedspace: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Feedspace: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">HubSpot</th><td title="HubSpot: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="HubSpot: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="HubSpot: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">ShowTrust</th><td title="ShowTrust: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="ShowTrust: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="ShowTrust: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">StoryVoice</th><td title="StoryVoice: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="StoryVoice: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="StoryVoice: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">Trustpilot</th><td title="Trustpilot: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Trustpilot: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Trustpilot: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">WiserReview</th><td title="WiserReview: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="WiserReview: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="WiserReview: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr><tr class=""><th scope="row">Zoho CRM</th><td title="Zoho CRM: named in 0 of 3 ChatGPT answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td><td title="Zoho CRM: named in 1 of 3 Gemini answers"><span class="pp" aria-label="1 of 3"><i class=on></i><i></i><i></i></span></td><td title="Zoho CRM: named in 0 of 3 Perplexity answers"><span class="pp" aria-label="0 of 3"><i></i><i></i><i></i></span></td></tr></tbody></table>
+</div></section>
+
+<section class="band"><div class="wrap pad">
+ <div class="top"><h2 class="sm">What buyers ask AI</h2><p>Five kinds of question, three of each. These are for a testimonial tool. Yours are written for your product.</p></div>
+ <p class="qbig"><span id="qbig">Best tool to collect customer testimonials?</span><i class="cur" aria-hidden="true"></i></p>
+ <div class="chips" id="chips"><button type="button" class="chip on" aria-pressed="true">Best</button><button type="button" class="chip" aria-pressed="false">Compare</button><button type="button" class="chip" aria-pressed="false">Switch</button><button type="button" class="chip" aria-pressed="false">Problem</button><button type="button" class="chip" aria-pressed="false">Budget</button></div>
+</div></section>
+
+<section class="band soft" id="how"><div class="wrap pad">
+ <h2>How it works</h2>
+ <div class="how3">
+  <div><div class="pic" aria-hidden="true"><div class="fake"><u>yourproduct.com</u><b>Send</b></div></div><h3>You send your link</h3><p>Name, website and type of product.</p></div>
+  <div><div class="pic" id="grid" aria-hidden="true"><div class="r"><span>ChatGPT</span><span class="cells"><i style="--d:0"></i><i style="--d:3"></i><i style="--d:6"></i><i style="--d:9"></i><i style="--d:12"></i><i style="--d:15"></i><i style="--d:18" class=y></i><i style="--d:21"></i><i style="--d:24"></i><i style="--d:27"></i><i style="--d:30"></i><i style="--d:33"></i><i style="--d:36"></i><i style="--d:39"></i><i style="--d:42"></i></span></div><div class="r"><span>Gemini</span><span class="cells"><i style="--d:1"></i><i style="--d:4"></i><i style="--d:7" class=y></i><i style="--d:10"></i><i style="--d:13"></i><i style="--d:16"></i><i style="--d:19"></i><i style="--d:22"></i><i style="--d:25"></i><i style="--d:28"></i><i style="--d:31"></i><i style="--d:34" class=y></i><i style="--d:37"></i><i style="--d:40"></i><i style="--d:43"></i></span></div><div class="r"><span>Perplexity</span><span class="cells"><i style="--d:2"></i><i style="--d:5"></i><i style="--d:8"></i><i style="--d:11"></i><i style="--d:14" class=y></i><i style="--d:17"></i><i style="--d:20"></i><i style="--d:23"></i><i style="--d:26" class=y></i><i style="--d:29"></i><i style="--d:32"></i><i style="--d:35"></i><i style="--d:38"></i><i style="--d:41" class=y></i><i style="--d:44"></i></span></div></div><h3>I collect 45 answers</h3><p>15 buyer questions in 3 apps, in new private chats.</p></div>
+  <div><div class="pic" aria-hidden="true"><div class="mini"><div><s>1</s>How often you are named</div><div><s>2</s>Who is named instead</div><div><s>3</s>What to fix first</div></div></div><h3>You get the report</h3><p>By email, from me. Do the fixes yourself, or pay me to.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="sample"><div class="wrap pad">
+ <div class="two" style="align-items:center">
+  <div class="desk"><div class="paper"><div class="hd"><span class="brand">mentioned<i>.</i></span><span>22 December 2026</span></div>
+   <h3>Shapo was named in 3 of 9 answers</h3><div class="row"><span>ChatGPT</span><span class="pips" aria-hidden="true"><i></i><i></i><i></i></span><span>0 of 3</span></div><div class="row"><span>Gemini</span><span class="pips" aria-hidden="true"><i></i><i></i><i></i></span><span>0 of 3</span></div><div class="row"><span>Perplexity</span><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span>3 of 3</span></div>
+   <h4>Named most often</h4><p>Senja 9 of 9, Famewall 8, Testimonial.to 8</p>
+   <h4>What I would try first</h4><p>Ask Guideflow and Gaugius to consider adding Shapo. Perplexity cited both in all 3 answers.</p></div></div>
+  <div><h2>What lands in your inbox</h2>
+   <ul class="gets"><li>Your score in each app</li><li>Who is named instead of you</li><li>Every answer, word for word</li><li>The pages the apps cite</li><li>What to fix first</li><li>What I am not sure about</li></ul>
+   <a class="btn smp" href="sample.html">Open the sample report</a>
+   <p style="font-size:14px;margin:18px 0 0;color:var(--mute);max-width:46ch">Shapo is a public example. It did not ask for this and is not a client. The sample covers one question. Yours covers 15.</p></div>
+ </div>
+ <div class="time"><div><strong>15 minutes</strong><p>Unblock the search crawlers. Say what you are in one plain sentence.</p></div><div><strong>1 day</strong><p>Write one honest comparison page: you and two tools buyers know.</p></div><div><strong>A few weeks</strong><p>Get onto the pages these apps cite. Collect real reviews. Ask again.</p></div></div>
+ <p class="src">Your fix list is sorted like this, so you can start the same day.</p>
+</div></section>
+
+<section class="band soft" id="price"><div class="wrap pad">
+ <h2>What it costs</h2>
+ <div class="plans">
+  <div class="plan"><h3>The check</h3><p class="pr">$0</p><p>For the first 100 products.</p><ul><li>15 buyer questions in 3 AI apps</li><li>The full report by email</li><li>The fix list, yours to use without me</li></ul></div>
+  <div class="plan b"><h3>The fix, if you want it</h3><p class="pr">$99</p><p>Once. You pay after you have the work.</p><ul><li>One honest comparison page, written for your site</li><li>Clearer wording for your homepage</li><li>The same questions asked again after 30 days</li></ul></div>
+ </div>
+ <p class="sub" style="margin-top:24px;max-width:62ch">I cannot promise that an AI app will name you. Nobody can. You are paying for the work, not for a ranking.</p>
+</div></section>
+
+<section class="join" id="join"><div class="wrap pad jgrid">
+ <div><h2>Find out if you are named</h2><p class="sub">No card, no calls. You get the report even if you never buy anything.</p></div>
+ <form id="form" novalidate>
+   <label>Product name<input id="business" name="business" autocomplete="organization" required></label>
+   <label>Website<input id="city" name="city" autocomplete="url" inputmode="url" placeholder="yourproduct.com" required></label>
+   <label class="full">Type of product
     <select id="category" name="category" required>
      <option value="">Choose one</option>
-     <option>Dentist or clinic</option><option>Lawyer or accountant</option><option>Plumber, electrician or HVAC</option><option>Restaurant or cafe</option><option>Salon, spa or gym</option><option>Real estate</option><option>Other local service</option>
-    </select></label>
+     <option>Marketing or sales tool</option><option>Customer support or feedback</option><option>Productivity or team tool</option><option>Developer tool</option><option>Finance or admin tool</option><option>Design or content tool</option><option>Other software</option>
+   </select></label>
    <label class="full">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
    <input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-   <button class="full" type="submit"><span>Join the waitlist</span></button>
+   <button class="full" type="submit"><span>Request my free check</span></button>
    <p id="msg" class="full" role="status"></p>
-   <p class="note full">We only use your details to send your check. No calls, no spam. <a class="faq" href="faq.html">Read the FAQ</a></p>
+   <p class="note full">I only use your details to send your check. To have them deleted, email gokul@luvias.in. <a class="faq" href="faq.html">Read the FAQ</a></p>
   </form>
- </div>
-</section>
+</div></section>
 
-<section class="how">
- <div class="wrap pad steps">
-  <div class="step"><div class="n">1</div><h3>We ask 15 real questions</h3><p>The questions people type when they look for your kind of business in your city, across three AI assistants.</p></div>
-  <div class="step"><div class="n">2</div><h3>You see your score</h3><p>How often you're named, who's named instead, and the exact answers, in one short report.</p></div>
-  <div class="step"><div class="n">3</div><h3>You get the fix list</h3><p>The listing, review and website changes most likely to get you named, in order. We can do them for you.</p></div>
- </div>
-</section>
+<section class="band" id="who"><div class="wrap pad two">
+ <h2>Who runs this</h2>
+ <div><p style="margin:0 0 14px;font:600 22px/1.35 var(--disp);letter-spacing:-.02em">I am Gokul Krishnan, a computer science engineering student in Coimbatore, India. I run Mentioned on my own, under my small business, Luvia.</p>
+ <p class="sub" style="max-width:56ch">It is new, so I have no client results to show you yet. That is why the check is free, and why you can test every answer yourself. Email <a href="mailto:gokul@luvias.in">gokul@luvias.in</a> or find me on <a href="https://www.linkedin.com/in/gokul-krishnan-841661328" rel="noopener">LinkedIn</a>.</p></div>
+</div></section>
 
-<section class="stat">
- <div class="wrap pad sgrid">
-  <div class="big"><span id="pct">40</span>%</div>
-  <div><h2>of small businesses saw traffic fall from Google changes and AI search</h2><p>WordStream survey of 300+ small businesses, reported by LocaliQ, 2026.</p></div>
- </div>
-</section>
+<section class="band soft" id="faq"><div class="wrap pad two">
+ <h2>Questions people ask</h2>
+ <div><div class="qa"><details><summary>Is it really free?</summary><p>Yes, for the first 100 products. No card. You can take the report and make the fixes yourself. If you want me to make them, it is $99 once, and you pay after you have the work.</p></details><details><summary>How does the check work?</summary><p>I ask three AI assistants 15 questions your buyers would ask, and count how often your product comes up. Each question is asked once in each app, 45 answers in all, in new private chats. AI answers change from day to day and person to person, so treat your score as a snapshot.</p></details><details><summary>When will I get my report?</summary><p>I do these one at a time, in the order requests come in, and email yours when it is ready.</p></details><details><summary>Can you guarantee AI will recommend me?</summary><p>No, and nobody honestly can. I show you the website and comparison page changes I would make first. The AI companies decide what their assistants say.</p></details><details><summary>What do you do with my details?</summary><p>I use your product name, website, type and email to run your check and send it. Nothing else. To have them deleted, email gokul@luvias.in.</p></details></div><p style="margin:20px 0 0"><a class="faq" href="faq.html">See all questions</a></p></div>
+</div></section>
 
-<footer class="wrap pad"><span class="brand">mentioned<i style="color:var(--r);font-style:normal">.</i></span><span>A free AI visibility check for local businesses. <a class="faq" href="faq.html">FAQ</a></span></footer>
+<footer><div class="wrap pad"><span class="brand">mentioned<i>.</i></span><span>Run by Gokul Krishnan, Coimbatore, India. Not connected to OpenAI, Google or Perplexity. <a class="faq" href="faq.html">FAQ</a></span></div></footer>
 
 <script>
 {
@@ -171,43 +234,41 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const h=$('h1');
 const parts=[];h.childNodes.forEach(n=>{if(n.nodeType===3)n.textContent.split(/(\s+)/).forEach(s=>parts.push(s.trim()?{t:s}:{s}));else parts.push({el:n})});
 h.textContent='';
-parts.forEach(p=>{if(p.s){h.append(' ');return}const sp=document.createElement('span');sp.className='wd';if(p.el)sp.append(p.el);else sp.textContent=p.t;h.append(sp)});
-const wds=[...h.querySelectorAll('.wd')];
-wds.forEach((w,i)=>setTimeout(()=>w.classList.add('on'),still?0:120+i*70));
+parts.forEach(p=>{if(p.s){h.append(' ');return}if(!p.el&&!p.t)return;const sp=document.createElement('span');sp.className='wd';if(p.el)sp.append(p.el);else sp.textContent=p.t;h.append(sp)});
+[...h.querySelectorAll('.wd')].forEach((w,i)=>setTimeout(()=>w.classList.add('on'),still?0:120+i*80));
 
-/* video: pause for reduced motion */
-const v=$('bg');if(still){v.removeAttribute('autoplay');v.pause()}
+/* background film. The still picture stays if the visitor wants less motion or saves data. */
+const bg=$('bg'),pz=$('pz');let held=still||!!navigator.connection?.saveData,onScreen=true;
+const film=()=>{pz.textContent=held?'Play film':'Pause film';if(held||!onScreen||document.hidden){bg.pause();return}
+ if(!bg.src)bg.src=innerWidth<700?'wall-phone.mp4':'wall.mp4';
+ bg.play().catch(e=>{if(e.name==='NotAllowedError'){held=true;film()}})};
+bg.muted=true;bg.addEventListener('playing',()=>bg.classList.add('on'));
+pz.addEventListener('click',()=>{held=!held;film()});
+new IntersectionObserver(e=>{onScreen=e[0].isIntersecting;film()}).observe(bg.parentElement);
+document.addEventListener('visibilitychange',film);film();
 
-/* AI answer loop */
-const scenes=[
- {ai:0,q:"Who's the best family dentist in Austin?",a:["Bright Smile Family Dental","Lakeside Dental Care","Oak Hill Dentistry"],who:"Your clinic was named in",s:1},
- {ai:1,q:"Best emergency plumber in Manchester?",a:["Northside Plumbing Co","FlowFix 24/7","Mersey Heating"],who:"Your company was named in",s:3},
- {ai:2,q:"Where should I get a haircut in Sydney?",a:["Harbour Cuts","The Barber Room","Bondi Hair Studio"],who:"Your salon was named in",s:0}
-];
-const tabs=[...$('tabs').children];
-const count=async(to)=>{const el=$('score');if(still){el.textContent=to+' of 15';return}let n=0;el.textContent='0 of 15';while(n<to){await wait(260);n++;el.textContent=n+' of 15'}};
-const play=async s=>{
- tabs.forEach((t,i)=>t.classList.toggle('on',i===s.ai));
- $('youl').textContent=s.who;$('score').textContent='0 of 15';
- const ans=$('ans');ans.innerHTML='';
- s.a.forEach((x,i)=>{const li=document.createElement('li');const b=document.createElement('b');b.textContent=i+1;li.append(b,document.createTextNode(x));ans.append(li)});
- const qt=$('qt');
- if(still){qt.textContent=s.q;[...ans.children].forEach(li=>li.classList.add('on'));count(s.s);return}
- qt.textContent='';
- for(const ch of s.q){qt.textContent+=ch;await wait(34)}
- await wait(380);
- for(const li of ans.children){li.classList.add('on');await wait(260)}
- await count(s.s);
- await wait(2600);
-};
-(async()=>{if(still){play(scenes[0]);return}let i=0;for(;;){await play(scenes[i%scenes.length]);i++}})();
+/* the first box carries the website down to the form */
+$('quick').addEventListener('submit',e=>{e.preventDefault();const v=$('qsite').value.trim();if(v)$('city').value=v;$('join').scrollIntoView({behavior:still?'auto':'smooth'});$('business').focus({preventScroll:true})});
 
-/* stat count up when seen */
-const pct=$('pct');
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting||still)return;io.disconnect();let n=0;const step=()=>{n+=1;pct.textContent=n;if(n<40)requestAnimationFrame(step)};pct.textContent='0';requestAnimationFrame(step)})},{threshold:.4});
-io.observe(pct);
+/* draw things when they are seen */
+const seen=(el,th)=>new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){el.classList.add('seen');o.disconnect()}},{threshold:th}).observe(el);
+$('slope').classList.add('anim');seen($('slope'),.35);seen($('grid'),.5);
 
-document.querySelectorAll('.faq').forEach(a=>{a.href='faq.html'+location.search});
+/* questions, typed one at a time */
+const QS=["Best tool to collect customer testimonials?", "Senja or Testimonial.to for a small SaaS?", "What are some alternatives to Senja?", "How do I show customer reviews on my site?", "Cheapest testimonial tool for a solo founder?"];
+const cb=[...$('chips').children],qb=$('qbig');let qi=0,qstop=still,qtok=0,qv=false;
+const showQ=async i=>{const me=++qtok;qi=i;cb.forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-pressed',i===j)});
+ if(still){qb.textContent=QS[i];return}
+ while(qb.textContent.length){qb.textContent=qb.textContent.slice(0,-2);await wait(12);if(me!==qtok)return}
+ for(const ch of QS[i]){qb.textContent+=ch;await wait(30);if(me!==qtok)return}};
+cb.forEach((b,i)=>b.addEventListener('click',()=>{qstop=true;showQ(i)}));
+new IntersectionObserver(e=>qv=e[0].isIntersecting).observe(qb.parentElement);setInterval(()=>{if(qv&&!qstop)showQ((qi+1)%QS.length)},5600);
+
+/* switch all three explanations together */
+const sb=[...$('sw').children];
+sb.forEach((b,i)=>b.addEventListener('click',()=>{sb.forEach((x,j)=>{x.classList.toggle('on',i===j);x.setAttribute('aria-pressed',i===j)});document.querySelectorAll('.views').forEach(a=>[...a.children].forEach((v,j)=>v.classList.toggle('on',i===j)))}));
+
+document.querySelectorAll('.faq').forEach(a=>{a.href='faq.html'+location.search});document.querySelector('.smp').href='sample.html'+location.search;
 
 /* waitlist form */
 const HOOK='https://n8n.luvias.in/webhook/mentioned-waitlist';
@@ -220,13 +281,12 @@ const src=(new URLSearchParams(location.search).get('src')||'landing').slice(0,4
 $('form').addEventListener('submit',async e=>{
  e.preventDefault();
  const d={business:$('business').value.trim(),city:$('city').value.trim(),category:$('category').value,email:$('email').value.trim(),website:$('website').value,source:src};
- if(!d.business||!d.city||!d.category||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)){$('msg').textContent='Please fill in every field with a real email.';return}
+ if(!d.business||!d.city||!/\.[a-z]{2,}/i.test(d.city)||!d.category||!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)){$('msg').textContent='Please fill in every field, with your website and a real email.';return}
  $('msg').textContent='Saving...';
- try{await send(d);$('msg').textContent="You're on the list. Your free check will come by email.";$('form').reset()}
- catch(err){const p=load();p.push(d);keep(p);$('msg').textContent="Saved on this device. We'll send it as soon as we can reach our server.";$('form').reset()}
+ try{await send(d);$('msg').textContent="Got it. I will email your check from gokul@luvias.in.";$('form').reset()}
+ catch(err){const p=load();p.push(d);keep(p);$('msg').textContent="Saved on this device. It will send the next time you open this page.";$('form').reset()}
 });
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
