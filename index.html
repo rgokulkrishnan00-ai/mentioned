@@ -139,7 +139,7 @@ footer .brand{color:var(--ink)}
    <input class="hp" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
    <button class="full" type="submit"><span>Join the waitlist</span></button>
    <p id="msg" class="full" role="status"></p>
-   <p class="note full">We only use your details to send your check. No calls, no spam.</p>
+   <p class="note full">We only use your details to send your check. No calls, no spam. <a class="faq" href="faq.html">Read the FAQ</a></p>
   </form>
  </div>
 </section>
@@ -159,7 +159,7 @@ footer .brand{color:var(--ink)}
  </div>
 </section>
 
-<footer class="wrap pad"><span class="brand">mentioned<i style="color:var(--r);font-style:normal">.</i></span><span>A free AI visibility check for local businesses.</span></footer>
+<footer class="wrap pad"><span class="brand">mentioned<i style="color:var(--r);font-style:normal">.</i></span><span>A free AI visibility check for local businesses. <a class="faq" href="faq.html">FAQ</a></span></footer>
 
 <script>
 {
@@ -206,6 +206,8 @@ const play=async s=>{
 const pct=$('pct');
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting||still)return;io.disconnect();let n=0;const step=()=>{n+=1;pct.textContent=n;if(n<40)requestAnimationFrame(step)};pct.textContent='0';requestAnimationFrame(step)})},{threshold:.4});
 io.observe(pct);
+
+document.querySelectorAll('.faq').forEach(a=>{a.href='faq.html'+location.search});
 
 /* waitlist form */
 const HOOK='https://n8n.luvias.in/webhook/mentioned-waitlist';
